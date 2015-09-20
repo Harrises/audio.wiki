@@ -5,4 +5,6 @@ This is a place to collect our shared knowledge/techniques and resources so that
 Table of Contents
 ===============================
 
-Power on Process
+[Power Sequence](Power Sequence)
+-----------------------------------
+How to turn things on and off.
