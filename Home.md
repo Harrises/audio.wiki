@@ -5,6 +5,9 @@ This is a place to collect our shared knowledge/techniques and resources so that
 Table of Contents
 ===============================
 
-[Power Sequence](Power-Sequence)
------------------------------------
+### [Power Sequence](Power-Sequence)
 How to turn things on and off.
+
+### [Sunday Morning PreService](Sunday-Morning-PreService)
+Process for arrival on Sunday.
+
