@@ -11,3 +11,6 @@ How to turn things on and off.
 ### [Sunday Morning PreService](Sunday-Morning-PreService)
 Process for arrival on Sunday.
 
+### [Mixing](Mixing)
+Tips/techniques for mixing the band.
+
