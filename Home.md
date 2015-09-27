@@ -11,6 +11,9 @@ How to turn things on and off.
 ### [Sunday Morning PreService](Sunday-Morning-PreService)
 Process for arrival on Sunday.
 
+### [During Service](During-Service)
+General sequence of things that happen during a Sunday Service.
+
 ### [Mixing](Mixing)
 Tips/techniques for mixing the band.
 
