@@ -1,4 +1,4 @@
-Sunday Morning Checklist
+Sunday Morning Pre-Service Checklist
 =========================
 
 ### 6:45 - 7:05
@@ -34,3 +34,7 @@ Ideally, go find and sound-check the wireless headset with the main speaker *in 
 > ### 8:00 - 8:30
 > Run sound for the classic service. *(If there are no special requirements for you after the worship has ended and the Speaker has begun speaking, you can return to the main auditorium)*
 
+### 8:15 - 9:15
+- Make sure the media person (or you) changes the Spotify playlist to "Main Preservice" rather than "Classic Preservice"
+- Listen to the "second run through" of songs for the band and mixing (see Mixing section for details). Make sure you are spending time out in the room listening in different areas.  Also, make sure you are making notes about different elements of different songs -- giving feedback to Marli if you note anything sounding "weird".
+- When band practice is over, turn up the Media in the sanctuary
