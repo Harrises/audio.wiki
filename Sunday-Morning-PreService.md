@@ -17,7 +17,7 @@ If time permits:
 
 ### 7:00 - 7:20
 - As soon as you're ready and the **first** band member is ready, start a sound check for each channel *(see the sound check topic for more details on how to approach that process)*.
-- Stay with the band until they run through at least one song. See notes on Mixing for how to approach this process.
+- Stay with the band until they run through at least one song. See notes on (Mixing)[Mixing] for how to approach this process.
 
 ### 7:40
 Ideally, go find and sound-check the wireless headset with the main speaker *in the sanctuary* at this point.
@@ -36,5 +36,5 @@ Ideally, go find and sound-check the wireless headset with the main speaker *in 
 
 ### 8:15 - 9:15
 - Make sure the media person (or you) changes the Spotify playlist to "Main Preservice" rather than "Classic Preservice"
-- Listen to the "second run through" of songs for the band and mixing (see Mixing section for details). Make sure you are spending time out in the room listening in different areas.  Also, make sure you are making notes about different elements of different songs -- giving feedback to Marli if you note anything sounding "weird".
+- Listen to the "second run through" of songs for the band and (Mixing)[Mixing]. Make sure you are spending time out in the room listening in different areas.  Also, make sure you are making notes about different elements of different songs -- giving feedback to Marli if you note anything sounding "weird".
 - When band practice is over, turn up the Media in the sanctuary
