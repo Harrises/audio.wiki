@@ -59,7 +59,9 @@ Here's a list of our current mappings:
 ### Aux Out (page 3)
 ![Routing Screen 03](https://raw.githubusercontent.com/Harrises/audio/master/photos/screen_routing_03.jpg)
 
-This page works basically the same as page 2, but instead of configuring the main 16 outputs, this configures what it calls the 6 "aux" outputs. These work basically the same as the main 16 outputs, but they're just called "aux".
+This page is a little weird because it is both **virtual** and **physical**. The Aux outs are **always** routed to the physical outputs on the back of the X32 Console.
+
+There are 6 AUX outputs that are currently configured as follows:
 
 These mappings are currently set to:
 1: (not used)
@@ -79,9 +81,40 @@ This configuration has gotten kinda messed up currently. I'll updated this as we
 ### AES50-A (page 6)
 ![Routing Screen 06](https://raw.githubusercontent.com/Harrises/audio/master/photos/screen_routing_06.jpg)
 
+This page (and pages 7 and 8) control **physical** routing. This is where we map the outputs defined on pages 2, 3, and 4 to actual physical outputs.
+
+This page specifically controls mapping logical outputs to the XLR outputs on the digital snakes. Column 1 is for outputs `AES50A 1-8`, which are the 8 XLR outputs on the **bottom** AES50. Column 2 is for outputs `AES50A 9-16` which are XLR outputs 1-8 on the **top** AES50.
+
+Currently, these are mapped to `Out 1-8` and `Out 9-16`, which means that the outputs on page 2 will be mapped to the 16 XLR outputs on the digital snakes.
+
+
 ### AES50-B (page 7)
-![Routing Screen 07](https://raw.githubusercontent.com/Harrises/audio/master/photos/screen_routing_07.jpg)
+With our configuration, this page doesn't actually do anything (we don't have anything connected to AES50-B, both digital snakes are on the "A" channel).
 
 ### XLR Out (page 8)
-On the back of the board, there are 16 XLR outs. Channels 1-14 are connected to a small snake that runs under the desk. Each channel on the snake is connected to the same number on the snake. So on the back of the board, 1 goes to 1, 2 goes to 2, etc.
+![Routing Screen 08](https://raw.githubusercontent.com/Harrises/audio/master/photos/screen_routing_08.jpg)
+
+This is another **physical routing** page. This controls which outputs are sent out the XLR outputs of the X32 Sound Board itself.
+
+These are currently configured the same as the AES50 outputs -- they route the outputs configured on page 2 to XLR outputs 1-16 on the back of the board.
+
+
+## Physical Routing
+
+### AES50 (Digital Snakes)
+
+### X32 Console XLR and Aux Outs
+
+On the back of the board, there are 6 AUX outs and 16 XLR outs.
+
+The configuration for these is on the "XLR Out" and "AUX Out" pages. Here's what's physically connected there:
+
+**AUX outs** are connected to individual 1/4" cables that run under the desk to the in-ear monitor "brain" called "IM-16".
+
+**XLR channels 1-14** are connected to a small snake that runs under the desk. Each channel on the snake is connected to the same number on the snake. So on the back of the board, 1 goes to 1, 2 goes to 2, etc. This snake also runs down to the in-ear monitor brain. 
+
+Unfortunately, the numbering on the back of the IM-16 does not match the numbering on the snake. Maybe we'll re-do that at some point. Right now, you can go to the routing page in the X32 and look at the "Out 1-16" page and get a feel for where things are going by seeing which logical outputs are routed to each channel.
+
+**XLR channels 15-16** are the main L-R that go to the amp closet.
+
 
