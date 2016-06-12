@@ -3,7 +3,7 @@ This is my attempt to describe what I'll call "routing". Basically, this is an a
 
 ## Terms
 
-### X32
+### X32 Console
 This is the sound board
 
 ### AES50
@@ -15,7 +15,9 @@ Within the X32 configuration, some pages deal with "physical" routing.
 ### Logical Routing
 Within the X32 configuration, some pages deal with "logical" routing. These can then be routed to "physical" devices.
 
-## Sound Board Routing
+
+
+## X32 Console Routing
 Here's the way that the "routing" configuration on the board is configured. To see this config, press the "ROUTING" button to the right of the screen. This opens up a screen with the following pages:
 
 ### Home
@@ -102,10 +104,15 @@ These are currently configured the same as the AES50 outputs -- they route the o
 ## Physical Routing
 
 ### AES50 (Digital Snakes)
+As far as inputs, inputs 1-16 on each snake are the channel inputs for the X32. The bottom snake is 1-16 and the top is 17-32.
+
+Right now, outputs 7 and 8 on the top digital snake go to the left and right fill speakers. Other than that, no other outputs are connected back there.
 
 ### X32 Console XLR and Aux Outs
 
-On the back of the board, there are 6 AUX outs and 16 XLR outs.
+As far as inputs, the Aux ins are connected to the Mac and the Airport Express (for air play).
+
+As far as outputs, there are 6 AUX outs and 16 XLR outs.
 
 The configuration for these is on the "XLR Out" and "AUX Out" pages. Here's what's physically connected there:
 
