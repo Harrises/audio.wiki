@@ -17,3 +17,5 @@ General sequence of things that happen during a Sunday Service.
 ### [Mixing](Mixing)
 Tips/techniques for mixing the band.
 
+### [Signal Paths](Signal-Paths)
+How stuff gets routed.
