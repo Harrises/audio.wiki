@@ -77,10 +77,10 @@ This page is similar to pages 2 and 3, but it controls a set of outputs called "
 This configuration has gotten kinda messed up currently. I'll updated this as we get this ironed out.
 
 ### AES50-A (page 6)
-
+![Routing Screen 06](https://raw.githubusercontent.com/Harrises/audio/master/photos/screen_routing_06.jpg)
 
 ### AES50-B (page 7)
-
+![Routing Screen 07](https://raw.githubusercontent.com/Harrises/audio/master/photos/screen_routing_07.jpg)
 
 ### XLR Out (page 8)
 On the back of the board, there are 16 XLR outs. Channels 1-14 are connected to a small snake that runs under the desk. Each channel on the snake is connected to the same number on the snake. So on the back of the board, 1 goes to 1, 2 goes to 2, etc.
