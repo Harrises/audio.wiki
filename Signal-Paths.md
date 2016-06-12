@@ -116,12 +116,21 @@ As far as outputs, there are 6 AUX outs and 16 XLR outs.
 
 The configuration for these is on the "XLR Out" and "AUX Out" pages. Here's what's physically connected there:
 
-**AUX outs** are connected to individual 1/4" cables that run under the desk to the in-ear monitor "brain" called "IM-16".
+**AUX outs** are connected to individual 1/4" cables that run under the desk either to the in-ear monitor "brain" called "IM-16" or to the small mixer below the desk.
 
-**XLR channels 1-14** are connected to a small snake that runs under the desk. Each channel on the snake is connected to the same number on the snake. So on the back of the board, 1 goes to 1, 2 goes to 2, etc. This snake also runs down to the in-ear monitor brain. 
+**XLR channels 1-14** are connected to a small snake that runs under the desk. Each channel on the snake is connected to the same number on the snake. So on the back of the board, 1 goes to 1, 2 goes to 2, etc. This snake also runs down to the in-ear monitor brain, except for channels 1-3 which go to the small mixer that sends to the lobby, green room, and nursing-mom's room. 
 
 Unfortunately, the numbering on the back of the IM-16 does not match the numbering on the snake. Maybe we'll re-do that at some point. Right now, you can go to the routing page in the X32 and look at the "Out 1-16" page and get a feel for where things are going by seeing which logical outputs are routed to each channel.
 
 **XLR channels 15-16** are the main L-R that go to the amp closet.
 
 
+## The mess under the desk:
+Okay, this is where it gets weird.
+
+X32 Outs 1-3 (which are assigned to mixbus 1-3) go to channels 1-3 on the small mixer. This mixer has two outputs. One output goes to the camera, and the other goes to the headphone-amp.  The headphone-amp sends a feed to the green room and another feed to the amp on the top shelf which feeds the lobby.
+
+![](https://raw.githubusercontent.com/Harrises/audio/master/photos/monitors_01.jpg)
+![](https://raw.githubusercontent.com/Harrises/audio/master/photos/monitors_02.jpg)
+![](https://raw.githubusercontent.com/Harrises/audio/master/photos/monitors_03.jpg)
+![](https://raw.githubusercontent.com/Harrises/audio/master/photos/monitors_04.jpg)
